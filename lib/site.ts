@@ -5,28 +5,28 @@
 // ─────────────────────────────────────────────────────────────
 
 export const SITE = {
-  name: "Shree Shyam Estate",
-  legalName: "Shree Shyam Estate | Property Dealer | Real Estate Consultant Gurugram",
+  name: "CHAIRMAN PROPERTIES",
+  legalName: "CHAIRMAN PROPERTIES | Property Dealer | Real Estate Consultant Gurugram",
   tagline: "Your Trusted Partner for Real Estate Investments in Gurgaon",
   description:
-    "Shree Shyam Estate is the trusted property dealer and real estate consultant for Gurugram, New Gurgaon, Dwarka Expressway & Delhi NCR. Explore luxury apartments, commercial spaces, SCO plots and high-growth investment opportunities with expert guidance.",
+    "CHAIRMAN PROPERTIES is the trusted property dealer and real estate consultant for Gurugram, New Gurgaon, Dwarka Expressway & Delhi NCR. Explore luxury apartments, commercial spaces, SCO plots and high-growth investment opportunities with expert guidance.",
   url: "https://www.shreeshyamestate.in",
-  phone: "+91 85278 17813",
-  phoneRaw: "918527817813",
-  whatsapp: "918527817813",
+  phone: "+91 99921 35647",
+  phoneRaw: "919992135647",
+  whatsapp: "919992135647",
   email: "info@shreeshyamestate.in",
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Shree%20Shyam%20Estate&query_place_id=ChIJF7dKHwA9DTkRo-lhY9Xcyqg",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=CHAIRMAN%20PROPERTIES&query_place_id=ChIJvTi-wgInDTkRDM3rhKHsfmc",
   mapsEmbed:
-    "https://www.google.com/maps/embed/v1/place?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY&q=place_id:ChIJF7dKHwA9DTkRo-lhY9Xcyqg",
+    "https://www.google.com/maps/embed/v1/place?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY&q=place_id:ChIJvTi-wgInDTkRDM3rhKHsfmc",
   // Approximate — verify against your Google Business Profile pin.
   geo: { lat: 28.3970, lng: 76.9698 },
   address: {
-    street: "Office -4, of the leaf, opp. SS Group, near khatu shyam mandir",
-    locality: "Sector 84, Gurugram",
+    street: "shop-7, Harchandpur bus stand, plot-47, Sohna-Ballabgarh Rd",
+    locality: "Sohna",
     region: "Haryana",
-    postalCode: "122012",
+    postalCode: "122103",
     country: "IN",
-    full: "Office -4, of the leaf, opp. SS Group, near khatu shyam mandir, Sector 84, Gurugram, Haryana 122012, India",
+    full: "shop-7, Harchandpur bus stand, plot-47, Sohna-Ballabgarh Rd, Sohna, Haryana 122103, India",
   },
   hours: "Mon–Sun · 9:30 AM – 8:00 PM",
   founded: "2008",
@@ -94,7 +94,7 @@ export const NAV_LINKS = [
 export function waLink(message?: string) {
   const text = encodeURIComponent(
     message ??
-      "Hi Shree Shyam Estate, I'd like to know more about investment opportunities in Gurgaon."
+      "Hi CHAIRMAN PROPERTIES, I'd like to know more about investment opportunities in Gurgaon."
   );
   return `https://wa.me/${SITE.whatsapp}?text=${text}`;
 }
