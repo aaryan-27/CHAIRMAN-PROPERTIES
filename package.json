@@ -1,8 +1,8 @@
 {
-  "name": "agarwal-realtors",
+  "name": "shree-shyam-estate",
   "version": "1.0.0",
   "private": true,
-  "description": "Agarwal Realtors — Luxury real estate advisory website for Gurgaon & Delhi NCR",
+  "description": "Shree Shyam Estate — Luxury real estate advisory website for Gurgaon & Delhi NCR",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

@@ -5,36 +5,36 @@
 // ─────────────────────────────────────────────────────────────
 
 export const SITE = {
-  name: "Singla Estate",
-  legalName: "Singla Estate | Property Dealer | Real Estate Consultant Gurugram",
+  name: "Shree Shyam Estate",
+  legalName: "Shree Shyam Estate | Property Dealer | Real Estate Consultant Gurugram",
   tagline: "Your Trusted Partner for Real Estate Investments in Gurgaon",
   description:
-    "Singla Estate is the trusted property dealer and real estate consultant for Gurugram, New Gurgaon, Dwarka Expressway & Delhi NCR. Explore luxury apartments, commercial spaces, SCO plots and high-growth investment opportunities with expert guidance.",
-  url: "https://www.singlaestate.in",
-  phone: "+91 99919 35935",
-  phoneRaw: "919991935935",
-  whatsapp: "919991935935",
-  email: "info@singlaestate.in",
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Singla%20Estate&query_place_id=ChIJh-GwPPklDTkRaoSxme8UtIw",
+    "Shree Shyam Estate is the trusted property dealer and real estate consultant for Gurugram, New Gurgaon, Dwarka Expressway & Delhi NCR. Explore luxury apartments, commercial spaces, SCO plots and high-growth investment opportunities with expert guidance.",
+  url: "https://www.shreeshyamestate.in",
+  phone: "+91 85278 17813",
+  phoneRaw: "918527817813",
+  whatsapp: "918527817813",
+  email: "info@shreeshyamestate.in",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Shree%20Shyam%20Estate&query_place_id=ChIJF7dKHwA9DTkRo-lhY9Xcyqg",
   mapsEmbed:
-    "https://www.google.com/maps/embed/v1/place?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY&q=place_id:ChIJh-GwPPklDTkRaoSxme8UtIw",
+    "https://www.google.com/maps/embed/v1/place?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY&q=place_id:ChIJF7dKHwA9DTkRo-lhY9Xcyqg",
   // Approximate — verify against your Google Business Profile pin.
-  geo: { lat: 28.2490, lng: 77.0154 },
+  geo: { lat: 28.3970, lng: 76.9698 },
   address: {
-    street: "Suryansh Hotel Sector-33, Badshahpur Sohna Rd, near Central Park Flower Valley",
-    locality: "Sohna, Gurugram",
+    street: "Office -4, of the leaf, opp. SS Group, near khatu shyam mandir",
+    locality: "Sector 84, Gurugram",
     region: "Haryana",
-    postalCode: "122103",
+    postalCode: "122012",
     country: "IN",
-    full: "Suryansh Hotel Sector-33, Badshahpur Sohna Rd, near Central Park Flower Valley, Sohna, Haryana 122103, India",
+    full: "Office -4, of the leaf, opp. SS Group, near khatu shyam mandir, Sector 84, Gurugram, Haryana 122012, India",
   },
   hours: "Mon–Sun · 9:30 AM – 8:00 PM",
   founded: "2008",
   social: {
-    instagram: "https://instagram.com/singlaestate",
-    facebook: "https://facebook.com/singlaestate",
-    youtube: "https://youtube.com/@singlaestate",
-    linkedin: "https://linkedin.com/company/singlaestate",
+    instagram: "https://instagram.com/shreeshyamestate",
+    facebook: "https://facebook.com/shreeshyamestate",
+    youtube: "https://youtube.com/@shreeshyamestate",
+    linkedin: "https://linkedin.com/company/shreeshyamestate",
   },
 } as const;
 
@@ -94,7 +94,7 @@ export const NAV_LINKS = [
 export function waLink(message?: string) {
   const text = encodeURIComponent(
     message ??
-      "Hi Singla Estate, I'd like to know more about investment opportunities in Gurgaon."
+      "Hi Shree Shyam Estate, I'd like to know more about investment opportunities in Gurgaon."
   );
   return `https://wa.me/${SITE.whatsapp}?text=${text}`;
 }

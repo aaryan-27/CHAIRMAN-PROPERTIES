@@ -18,7 +18,12 @@
       "Bash(grep -rnoE \">[A-Z]{2}<|>[A-Z]{2} *$|AGARWAL|MAHADEV|GOPAL|AMRAJ\" app/icon.tsx app/apple-icon.tsx app/opengraph-image.tsx components/ui/Logo.tsx)",
       "Bash(grep -nE \"AR$|>AR|AI|MP|GE|Agarwal Realtors|Mahadev|Gopal\" app/opengraph-image.tsx)",
       "Bash(git commit -q -m ' *)",
-      "Bash(echo \"ls-remote exit: $?\")"
+      "Bash(echo \"ls-remote exit: $?\")",
+      "Bash(git commit -m ' *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(grep -E '\\\\.\\(html|js|jsx|ts|tsx|json|css\\)$')",
+      "Bash(grep -E '\\\\.\\(html|js|ts|jsx|tsx|css|json\\)$')"
     ]
   }
 }

@@ -21,7 +21,7 @@ export default function AppleIcon() {
       >
         <div style={{ fontSize: 92, fontWeight: 800, lineHeight: 1 }}>AR</div>
         <div style={{ fontSize: 14, letterSpacing: 3, color: "#E9D3A6", marginTop: 8 }}>
-          AGARWAL REALTORS
+          SHREE SHYAM ESTATE
         </div>
       </div>
     ),
